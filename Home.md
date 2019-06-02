@@ -4,7 +4,9 @@ Welcome to the JDA-Command wiki!
 JDA-Command is a light and fast annotation-driven command library that was originally intended for use alongside the [Java Discord API by DV8FromTheWorld](https://github.com/dv8fromtheworld/jda)
 
 # Installation
+Latest Stable Version:
 
+![1.1.3](https://img.shields.io/badge/Version-1.1.3-blue.svg)
 ### Maven
 ```xml
 <!--Repository for JDA-Command-->
