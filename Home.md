@@ -18,7 +18,7 @@ JDA-Command is a light and fast annotation-driven command library that was origi
 <dependency>
    <groupId>com.github.rainestormee</groupId>
    <artifactId>JDA-Command</artifactId>
-   <version>1.1.3</version>
+   <version>x.y.z</version>
 </dependency>
 ```
 
@@ -31,6 +31,6 @@ repositories {
 
 dependencies {
     //JDA-Command dependency
-    compile 'com.github.rainestormee:JDA-Command:1.1.3'
+    compile 'com.github.rainestormee:JDA-Command:x.y.z'
 }
 ```
