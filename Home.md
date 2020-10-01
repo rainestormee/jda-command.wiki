@@ -6,7 +6,7 @@ JDA-Command is a light and fast annotation-driven command library that was origi
 # Installation
 Latest Stable Version:
 
-![1.1.3](https://img.shields.io/badge/Version-1.1.3-blue.svg)
+![1.1.5](https://img.shields.io/badge/Version-1.1.5-blue.svg)
 ### Maven
 ```xml
 <!--Repository for JDA-Command-->
